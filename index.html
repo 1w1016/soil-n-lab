@@ -32,6 +32,7 @@
       <nav class="main-nav" aria-label="主导航">
         <a href="#workbench">数据工作台</a>
         <a href="#methods">方法口径</a>
+        <a href="#maize">玉米试验</a>
         <a href="#roadmap">项目路线</a>
       </nav>
 
@@ -375,9 +376,143 @@
         </div>
       </section>
 
+      <section class="maize-section" id="maize">
+        <div class="maize-intro">
+          <p class="section-index">03 / MAIZE EXPERIMENT</p>
+          <h2>玉米试验，<br />不止测“固氮”</h2>
+          <p>
+            玉米不是豆科作物，研究重点是玉米根际土壤中的非共生固氮过程。
+            方案把土壤环境、固氮潜势、功能微生物与产量连接成一条可检验的证据链。
+          </p>
+          <div class="maize-actions">
+            <a class="button button-primary" href="docs/corn-experiment-plan.md">
+              查看完整实验 SOP
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="button button-outline"
+              href="data/corn-indicator-template.csv"
+              download
+            >
+              下载指标矩阵 CSV
+            </a>
+          </div>
+          <p class="maize-caution">
+            <span aria-hidden="true">!</span>
+            ARA 是潜在活性，不是玉米“共生固氮量”
+          </p>
+        </div>
+
+        <div class="maize-content">
+          <article class="maize-feature">
+            <div class="maize-feature-label">
+              <span>RECOMMENDED DESIGN</span>
+              <span>4 × 6</span>
+            </div>
+            <h3>等氮量下，比较有机肥替代比例</h3>
+            <p>
+              总施氮量一致，才能把差异更多归因于氮素形态和有机碳输入，
+              避免把施氮量差异误解释为有机替代效应。
+            </p>
+            <div class="treatment-grid">
+              <div>
+                <span>CK</span>
+                <strong>不施氮</strong>
+                <small>氮限制基线</small>
+              </div>
+              <div>
+                <span>CF</span>
+                <strong>100% 化肥氮</strong>
+                <small>常规参照</small>
+              </div>
+              <div>
+                <span>M30</span>
+                <strong>30% 有机替代</strong>
+                <small>中等替代</small>
+              </div>
+              <div>
+                <span>M50</span>
+                <strong>50% 有机替代</strong>
+                <small>较高替代</small>
+              </div>
+            </div>
+            <div class="maize-feature-meta">
+              <span>6 个独立盆 / 处理</span>
+              <span>根际 + 非根际</span>
+              <span>V6 · R1 · R6</span>
+            </div>
+          </article>
+
+          <div class="indicator-tiers">
+            <article class="indicator-card indicator-core">
+              <span class="indicator-kicker">CORE / 必测</span>
+              <h3>论文主证据</h3>
+              <ul>
+                <li>株高、SPAD、生物量、产量构成</li>
+                <li>籽粒与秸秆全氮、植株氮累积量</li>
+                <li>pH、SOC、TN、铵态氮、硝态氮</li>
+                <li>根际与非根际 ARA 潜在固氮活性</li>
+              </ul>
+            </article>
+            <article class="indicator-card indicator-mechanism">
+              <span class="indicator-kicker">MECHANISM / 机制</span>
+              <h3>解释“为什么”</h3>
+              <ul>
+                <li><code>nifH</code> 基因拷贝数</li>
+                <li>16S rRNA 基因总丰度</li>
+                <li>微生物量碳、微生物量氮</li>
+                <li>根长、根表面积与根系生物量</li>
+              </ul>
+            </article>
+            <article class="indicator-card indicator-advanced">
+              <span class="indicator-kicker">ADVANCED / 进阶</span>
+              <h3>形成更强证据</h3>
+              <ul>
+                <li><code>nifH</code> 扩增子群落分析</li>
+                <li>¹⁵N₂ 标记直接定量固氮</li>
+                <li>¹⁵N 稀释区分氮素来源</li>
+                <li>根系分泌物与团聚体分析</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="evidence-chain">
+            <div class="evidence-chain-heading">
+              <span>THESIS EVIDENCE CHAIN</span>
+              <span>不是只测一个指标就下结论</span>
+            </div>
+            <div class="evidence-steps">
+              <div>
+                <span>01</span>
+                <strong>有机替代</strong>
+                <small>碳源与氮形态改变</small>
+              </div>
+              <i aria-hidden="true">→</i>
+              <div>
+                <span>02</span>
+                <strong>土壤环境</strong>
+                <small>pH · 矿质氮 · SOC</small>
+              </div>
+              <i aria-hidden="true">→</i>
+              <div>
+                <span>03</span>
+                <strong>固氮功能</strong>
+                <small>ARA · nifH</small>
+              </div>
+              <i aria-hidden="true">→</i>
+              <div>
+                <span>04</span>
+                <strong>玉米响应</strong>
+                <small>氮吸收 · 产量</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="roadmap-section" id="roadmap">
         <div class="roadmap-intro">
-          <p class="section-index">03 / RESEARCH ROADMAP</p>
+          <p class="section-index">04 / RESEARCH ROADMAP</p>
           <h2>一个能长大的<br />科研项目</h2>
           <p>
             从做对一次 ARA 实验开始，逐步连接土壤化学、微生物群落与田间过程。
