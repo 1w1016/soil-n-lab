@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite this repository."
+title: "SoilN Lab: a browser-based workbench for soil biological nitrogen fixation data"
+type: software
+authors:
+  - name: "SoilN Lab contributors"
+repository-code: "https://github.com/REPLACE_WITH_GITHUB_USERNAME/soil-n-lab"
+abstract: "A lightweight, local-first workbench for acetylene reduction assay (ARA) calculations, quality checks, summaries and export."
+keywords:
+  - soil nitrogen fixation
+  - acetylene reduction assay
+  - biological nitrogen fixation
+  - soil science
+license: MIT
+version: 0.1.0
+date-released: 2026-11-30
