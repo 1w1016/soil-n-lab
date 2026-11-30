@@ -4,7 +4,7 @@ title: "SoilN Lab: a browser-based workbench for soil biological nitrogen fixati
 type: software
 authors:
   - name: "SoilN Lab contributors"
-repository-code: "https://github.com/REPLACE_WITH_GITHUB_USERNAME/soil-n-lab"
+repository-code: "https://github.com/1w1016/soil-n-lab"
 abstract: "A lightweight, local-first workbench for acetylene reduction assay (ARA) calculations, quality checks, summaries and export."
 keywords:
   - soil nitrogen fixation
